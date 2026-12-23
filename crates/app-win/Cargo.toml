@@ -1,0 +1,22 @@
+[package]
+name = "app-win"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "EasyMV"
+path = "src/main.rs"
+
+[dependencies]
+glass-ui = { path = "../glass-ui" }
+glow.workspace = true
+glutin.workspace = true
+glutin-winit.workspace = true
+player-core = { path = "../player-core" }
+player-engine = { path = "../player-engine" }
+raw-window-handle.workspace = true
+rfd.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+windows.workspace = true
+winit.workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "glass-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+cosmic-text.workspace = true
+glow.workspace = true
+player-core = { path = "../player-core" }
+tracing.workspace = true
